@@ -12,6 +12,20 @@ user: pi
 password: raspberry  
 Introduce the following commands:
 ```
+raspi-config --expand-rootfs
+sudo reboot
+raspi-config
+
+```
+Enter sudo raspi-config in a terminal window.  
+Select Interfacing Options.  
+Navigate to and select SSH.  
+Choose Yes.  
+Select Ok.  
+Choose Finish.  
+
+Install Requirements
+```
 lsb_release
 sudo apt-get update
 sudo apt-get upgrade
