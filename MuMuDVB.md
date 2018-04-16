@@ -51,7 +51,7 @@ Download the folowing file with sftp and then get:
 ```
 /lib/modules/<currentversion>/kernel/drivers/media/dvb-frontends/stv0900.ko
 ```
-Modify the file with [Hex Editor](https://mh-nexus.de/en/hxd/)
+Modify the file with [Hex Editor](https://mh-nexus.de/en/hxd/) and then Upload the file to the same location
 
 ```
 Open a copy of the stv0900.ko file in your preferred hex editor and search for:  
@@ -63,8 +63,28 @@ Change the two c0 bytes to 00 . (Example Below):
 73 f5 00 00 73 f3 00 00 . 
   
 Save and replace the stv0900.ko file wherever it was . 
+Then reboot
 ```
-Upload the file to the same location
+Check the adapter is running with the following command:
+```
+dmesg | grep dvb
+```
+
+If Everything is ok . Issue the command ~./m
+
+To see udpxy status
+http://substitute-with-raspberry-pi-ip-address:4022/status
+
+The hear the stingray music channels move your antenna to 89w 
+
+To listen via http open stingray-http.3mu from 3mu directory and then with an editor (notepad in windows, textedit in OSX) and substitute ip adress 192.168.1.66 with your raspberry pi address. Save the file. Then open stingray-http.3mu with vlc,kodi,etc... in wherever device you might to use (android device,ios device, windows desktop,osx desktop,etc) that is connected in the same net of the raspberry using utp cable or wifi.
+
+If you want listen with kodi in your raspberry open stingray-multicast.3mu
+```
+```
+
+```
+```
 
 ```
 ```
