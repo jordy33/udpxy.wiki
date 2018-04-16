@@ -46,21 +46,25 @@ cd udpxy
 sudo make
 sudo make install
 ```
-
+To support 8psk for prof7500:
+Download the folowing file with sftp and then get:
 ```
+/lib/modules/<currentversion>/kernel/drivers/media/dvb-frontends/stv0900.ko
 ```
+Modify the file with [Hex Editor](https://mh-nexus.de/en/hxd/)
 
 ```
 Open a copy of the stv0900.ko file in your preferred hex editor and search for:  
   
 73 f5 c0 00 73 f3 c0 00  
   
-Change the two c0 bytes to 00 . 
+Change the two c0 bytes to 00 . (Example Below):
 
 73 f5 00 00 73 f3 00 00 . 
   
 Save and replace the stv0900.ko file wherever it was . 
 ```
+Upload the file to the same location
 
 ```
 ```
